@@ -1,4 +1,4 @@
-**# What happened on a week by week basis **
+# ## **What happened on a week by week basis**
 
 **## Week 1**
 - Picked a project 
