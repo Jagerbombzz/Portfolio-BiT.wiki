@@ -3,6 +3,7 @@
 ## **Week 1**
 - Picked a project (Internet of Things)
 - Discussed amongst the group end goals and Tasks.
+- Signed up for forms of communication Slack, Trello.
 
 ## **Week 2**
 -
