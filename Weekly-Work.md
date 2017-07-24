@@ -1,7 +1,7 @@
 # **What happened on a week by week basis**
 
 ## **Week 1**
-- Picked a project 
+- Picked a project (Internet of Things)
 - Discussed amongst the group end goals and Tasks.
 
 ## **Week 2**
