@@ -4,10 +4,11 @@
 - Picked a project (Internet of Things)
 - Discussed amongst the group end goals and Tasks.
 - Signed up for forms of communication Slack, Trello.
+- Started research on...
 
 ## **Week 2**
--
--
+- Looked at past work done to better understand how it works.
+- continued research...
 
 ## **Week 3**
 -
