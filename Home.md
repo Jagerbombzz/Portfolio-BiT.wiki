@@ -1,6 +1,6 @@
 # **What happened on a week by week basis**
 
-**## Week 1**
+## **Week 1**
 - Picked a project 
 - Discussed amongst the group end goals and Tasks.
 
