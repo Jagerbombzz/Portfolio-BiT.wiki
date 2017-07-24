@@ -1,1 +1,1 @@
-Welcome to the Portfolio-BiT wiki!
+The associated repository contains work by Nick Mowat for their final year project at Otago Polytechnic. This wiki contains a description and reflection on contributions made to the project during semester 2.
