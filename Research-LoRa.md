@@ -18,6 +18,6 @@ Connecting virtually all things (sensors, gateways, machines, devices, animals, 
 
 ## **How does the Technology work?**
 
-<img src="http://www.semtech.com/wireless-rf/internet-of-things/img/what-network_diagram.png" width="50%">
+<img src="http://www.semtech.com/wireless-rf/internet-of-things/img/what-network_diagram.png" width="100%">
 
 ## **What interests me about LoRa?**
