@@ -4,7 +4,7 @@ Connecting virtually all things (sensors, gateways, machines, devices, animals, 
 
 ## **What is LoRa?**
 
-	LoRa (Long range Radio) It is long range, low power, wireless technology.
+	LoRa(Long range Radio) is long range, low power, wireless technology.
 
 ## **What is it used for?**
 
