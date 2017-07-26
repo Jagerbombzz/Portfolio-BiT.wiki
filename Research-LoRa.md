@@ -13,7 +13,7 @@ Connecting virtually all things (sensors, gateways, machines, devices, animals, 
 	- Early warnings for natural disasters 
 	- Saving lives 
 
-	It is being intergrated into cars, streets, loghts, manufactoring equipment, home appliances, wearable devices and pretty much anything really you can think of.
+	It is being integrated into cars, streets, lights, manufacturing equipment, home appliances, wearable devices and pretty much anything really you can think of.
 
 
 ## **What interests me about LoRa?**
