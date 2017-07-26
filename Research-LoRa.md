@@ -1,4 +1,4 @@
-	# **-Internet of Things- **
+	# **Internet of Things**
 Connecting virtually all things (sensors, gateways, machines, devices, animals, people)
 
 
