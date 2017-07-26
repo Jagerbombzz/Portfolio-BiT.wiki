@@ -4,11 +4,9 @@ Connecting virtually all things (sensors, gateways, machines, devices, animals, 
 
 ## **What is LoRa?**
 
-<img src="http://www.semtech.com/wireless-rf/internet-of-things/img/home-LoRa-IoT.png" width="60%">
-
 	LoRa(Long range Radio) is long range, low power, wireless technology.
 
-
+<img src="http://www.semtech.com/wireless-rf/internet-of-things/img/home-LoRa-IoT.png" width="60%">
 
 
 ## **What is it used for?**
