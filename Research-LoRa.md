@@ -16,4 +16,8 @@ Connecting virtually all things (sensors, gateways, machines, devices, animals, 
 	It is being integrated into cars, streets, lights, manufacturing equipment, home appliances, wearable devices and pretty much anything really you can think of.
 
 
+## **How does the Technology work?**
+
+<img src="http://www.semtech.com/wireless-rf/internet-of-things/img/what-network_diagram.png" width="50%">
+
 ## **What interests me about LoRa?**
