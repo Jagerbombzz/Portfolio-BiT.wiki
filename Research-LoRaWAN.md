@@ -9,7 +9,7 @@ Connecting virtually all things (sensors, gateways, machines, devices, animals, 
 
 ## **What is it used for?**
 
-<img src="http://www.semtech.com/wireless-rf/internet-of-things/img/home-LoRa-IoT.png" width="60%">
+<img src="http://www.semtech.com/wireless-rf/internet-of-things/img/home-LoRa-IoT.png" width="60%" align"center">
 
 - Climate change
 - Pollution control 
