@@ -4,7 +4,7 @@ Connecting virtually all things (sensors, gateways, machines, devices, animals, 
 
 ## **What is LoRa?**
 
-LoRa(Long range Radio) is long range, low power, wireless technology. Smart Internet of Things(IoT) applications have improved the way we interact. These applications can and have been used to tackle some of the biggest challenges facing many cities worldwide helping with detection of natural disasters, pollution control, monitoring the effects of climate change which inherently saves lives in the process. Both large and small businesses are also reaping the benefits though improvements in operations and machine efficiency as well as a reduction in costs.
+LoRa (Long range Radio) is long range, low power, wireless technology. Smart Internet of Things (IoT) applications have improved the way we interact. These applications can and have been used to tackle some of the biggest challenges facing many cities worldwide helping with detection of natural disasters, pollution control, monitoring the effects of climate change which inherently saves lives in the process. Both large and small businesses are also reaping the benefits though improvements in operations and machine efficiency as well as a reduction in costs.
 
 
 ## **What is it used for?**
