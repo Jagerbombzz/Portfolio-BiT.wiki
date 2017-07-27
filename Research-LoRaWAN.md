@@ -23,4 +23,7 @@ It is being integrated into cars, streets, lights, manufacturing equipment, home
 
 <img src="http://www.semtech.com/wireless-rf/internet-of-things/img/what-network_diagram.png" width="100%">
 
+It is low in cost by way of investments and the 
+
+
 ## **What interests me about LoRa?**
