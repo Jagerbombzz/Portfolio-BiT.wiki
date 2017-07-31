@@ -14,11 +14,11 @@
 - Started Task one Research on Internet of Things.
 - Decided on Trello cards to Work on 
 - Research on capabilities of lora-server versus The Things Network Server.
-  -- 1. Research regarding lora-server VS ttn-server
-  -- 2. Capability comparison of lora-server VS ttn-server (what can each do and not do)
-  -- 3. Suitability of each for our project
-  -- 4. Check for compatibility for NZ lora frequencies
-  -- 5. Installation and testing of both (try using already established iC880a gateway and Dragino lorashield node).
+  1. Research regarding lora-server VS ttn-server
+  2. Capability comparison of lora-server VS ttn-server (what can each do and not do)
+  3. Suitability of each for our project
+  4. Check for compatibility for NZ lora frequencies
+  5. Installation and testing of both (try using already established iC880a gateway and Dragino lorashield node).
 
 ## **Week 4**
 - Cleaned up look layout of shared Github repo.
