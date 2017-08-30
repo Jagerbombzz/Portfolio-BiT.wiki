@@ -25,23 +25,23 @@
 - Output research to Shared GitHub page
 
 ## **Week 5**
--
--
+- Was (sick) Not much done this week.
+
 
 ## **Week 6**
--
--
+- Researched into MongoDB looked into some server side database with Oscar 
+- Documentation some work.
 
 ## **Week 7**
--
--
+- Made some minor changes to the Github pages.
+- Started 2nd Task, which was looking for parts and later building the enclosure for our devices.
 
 ## **Week 8**
--
+- 
 -
 
 ## **Week 9**
--
+- Start Task 3...
 -
 
 ## **Week 10**
@@ -49,7 +49,7 @@
 -
 
 ## **Week 11**
--
+- Start task 4...
 -
 
 ## **Week 12**
