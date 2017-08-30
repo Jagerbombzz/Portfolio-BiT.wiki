@@ -37,19 +37,19 @@
 - Started 2nd Task, which was looking for parts and later building the enclosure for our devices.
 
 ## **Week 8**
+- Build Enclosure for the device.
+- Help with other tasks ie Trello cards.
+
+## **Week 9**
 - 
 -
 
-## **Week 9**
+## **Week 10**
 - Start Task 3...
 -
 
-## **Week 10**
--
--
-
 ## **Week 11**
-- Start task 4...
+- 
 -
  ------------------- BREAK ---------------------
 
@@ -58,7 +58,7 @@
 -
 
 ## **Week 13**
--
+- Start Task 4...
 -
 
 ## **Week 14**
