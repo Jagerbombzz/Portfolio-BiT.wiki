@@ -34,11 +34,13 @@
 
 ## **Week 7**
 - Made some minor changes to the Github pages.
-- Started 2nd Task, which was looking for parts and later building the enclosure for our devices.
+- Started 2nd Task, which was looking for parts and later building the enclosure for our devices. 
 
 ## **Week 8**
-- Build Enclosure for the device.
-- Help with other tasks ie Trello cards.
+- Build Enclosure for the device. (which has now been handed over to engineering department)
+- Meet With Engineering Department to provide them with what we needed for enclosures.
+- Web Design the Github site to look more fancy.
+- Help other group members with other tasks ie Trello cards.
 
 ## **Week 9**
 - 
