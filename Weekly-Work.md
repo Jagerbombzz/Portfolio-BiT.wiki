@@ -43,8 +43,8 @@
 - Help other group members with other tasks ie Trello cards.
 
 ## **Week 9**
-- 
--
+- Task 2. Worked on the Webpage How it looks and functions.
+- Group then decided to change and use Bootstrap so have switched to  a Bootstrap format.
 
 ## **Week 10**
 - Start Task 3...
