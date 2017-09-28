@@ -53,6 +53,7 @@
 ## **Week 11**
 - Task 2 Website design, and functionality, Documentation for the pages.
 - Worked on css of Research pages and links of the pages done some brief write-ups for them.
+- Research pages: (Main, Gateway, Server, LoRaWAN, IOT)
 - Started work on the development pages..
 
  ------------------------------ 2 Week BREAK ------------------------------
