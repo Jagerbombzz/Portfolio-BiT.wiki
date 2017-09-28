@@ -47,24 +47,26 @@
 - Group then decided to change and use Bootstrap so have switched to  a Bootstrap format.
 
 ## **Week 10**
-- Start Task 3...
--
+- Meet with design department with Campbell to propose enclosure design, ask them to build them for us.
+- Finish work on Homepage css, proof read write ups fixed errors, 
 
 ## **Week 11**
-- 
--
- ------------------- BREAK ---------------------
+- Task 2 Website design, and functionality, Documentation for the pages.
+- Worked on css of Research pages and links of the pages done some brief write-ups for them.
+- Started work on the development pages..
+
+ ------------------------------ 2 Week BREAK ------------------------------
 
 ## **Week 12**
--
+- Task 3.... Deployment of devices, testing.... etc 
 -
 
 ## **Week 13**
-- Start Task 4...
+- 
 -
 
 ## **Week 14**
--
+- Task 4 Working on Poster, showcase day... 
 -
 
 ## **Week 15**
@@ -72,6 +74,5 @@
 -
 
 ## **Week 16 (Final Week)** 
--
--
+- Prep for showcase 
 
