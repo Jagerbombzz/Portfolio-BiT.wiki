@@ -48,7 +48,8 @@
 
 ## **Week 10**
 - Meet with design department with Campbell to propose enclosure design, ask them to build them for us.
-- Finish work on Homepage css, proof read write ups fixed errors, 
+- Finish work on Homepage css, proof read write ups fixed errors.
+- Fixed up any mistakes made with the linked page write ups.
 
 ## **Week 11**
 - Task 2 Website design, and functionality, Documentation for the pages.
@@ -59,7 +60,6 @@
  ------------------------------ 2 Week BREAK ------------------------------
 
 ## **Week 12**
-- Task 3.... Deployment of devices, testing.... etc 
 - Was Hospitalized for day after night before injury.
 - Took time to heal and recover
 
@@ -69,7 +69,8 @@
 
 ## **Week 14**
 - Working on Poster continued,
--
+- Working on Login page continued.
+- Fixed up broken links with Website
 
 ## **Week 15**
 - Final prep showcase day.
