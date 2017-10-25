@@ -60,20 +60,21 @@
 
 ## **Week 12**
 - Task 3.... Deployment of devices, testing.... etc 
--
+- Was Hospitalized for day after night before injury.
+- Took time to heal and recover
 
 ## **Week 13**
-- 
--
+- Started work on Poster for devices made easy less 'geek' speak.
+- Worked on the Login Page with Oscar.
 
 ## **Week 14**
-- Task 4 Working on Poster, showcase day... 
+- Working on Poster continued,
 -
 
 ## **Week 15**
--
--
+- Final prep showcase day.
+- 
 
 ## **Week 16 (Final Week)** 
-- Prep for showcase 
+- Finished up Portfolio, CV, Reflective Story, Timeline, Peer Review, Technical report.
 
