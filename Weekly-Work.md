@@ -71,10 +71,11 @@
 - Working on Poster continued,
 - Working on Login page continued.
 - Fixed up broken links with Website
+- Fixed up the look and layout of the website.
 
 ## **Week 15**
 - Final prep showcase day.
-- 
+
 
 ## **Week 16 (Final Week)** 
 - Finished up Portfolio, CV, Reflective Story, Timeline, Peer Review, Technical report.
