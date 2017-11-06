@@ -9,4 +9,4 @@ Originally I was asked to make a 2nd poster to go with the main one and was aske
 
 I thought that adding in all this different information into one poster would make it too confusing and a bit too busy. I suggested that maybe I make small leaflet type posters with 'How to build a Node', 'What can I use a node for', 'how to login and get information/data form your node'. I didn't get a response, but however made them anyway.
 
-  <img src="https://lh6.googleusercontent.com/XLIebBtTdzw88hzU6OwKi9FN4NwdTv7eR0oePTQQWFuMzqZTGjCK6vQt3IOj9EQwcjTQbenUYWPbnZ1bMfyx=w1920-h925-rw"; height = "100%"; width= "100%">
+  <img src="https://lh6.googleusercontent.com/XLIebBtTdzw88hzU6OwKi9FN4NwdTv7eR0oePTQQWFuMzqZTGjCK6vQt3IOj9EQwcjTQbenUYWPbnZ1bMfyx=w1920-h925-rw">
