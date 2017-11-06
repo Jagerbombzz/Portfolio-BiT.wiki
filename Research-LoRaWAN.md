@@ -26,5 +26,5 @@ It is being integrated into cars, streets, lights, manufacturing equipment, home
 It is low in cost by way of investments and the 
 
 
-**## What is the Internet of Things?**
+## **What is the Internet of Things?**
 The Internet of Things is the inter-networking of devices such as smart devices, sensors, software, and other items embedded with electronics. Connecting these devices to a network creates the Internet of Things and enables the collection and exchange of data between devices and server. This data can then be used accessed and used by an end user. Although very similar, this is not to be confused by wifi. The IoT uses slightly different technology to achieve this. Our Iot solution is implemented using LoRaWAN. 
