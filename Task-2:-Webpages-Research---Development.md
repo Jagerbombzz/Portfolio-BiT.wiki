@@ -3,5 +3,5 @@ Added the information gathered by other members of the group added their documen
 
 https://otagopolytechnic.github.io/DunedinIoT/research/README.html
 
-Changes made Re Git commits:
+Changes made Re Git commits (Chaos-Liger):
 https://github.com/OtagoPolytechnic/DunedinIoT/graphs/contributors
